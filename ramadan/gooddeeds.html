@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Deeds Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html" id="navHome">Home</a>
+    <a href="gooddeeds.html" id="navDeeds">Good Deeds</a>
+    <a href="dua.html" id="navDua">Daily Dua</a>
+    <a href="quran.html" id="navQuran">Quran Verse</a>
+</nav>
+
+<div class="container">
+    <h1 id="deedsTitle">🌙 Ramadan Good Deeds Tracker</h1>
+    <button onclick="toggleLanguage()">Change Language</button>
+
+    <form id="deedsForm">
+        <label id="l1"><input type="checkbox"> I prayed all 5 prayers</label><br><br>
+        <label id="l2"><input type="checkbox"> I fasted today</label><br><br>
+        <label id="l3"><input type="checkbox"> I read Quran</label><br><br>
+        <label id="l4"><input type="checkbox"> I gave charity</label><br><br>
+        <label id="l5"><input type="checkbox"> I helped someone</label><br><br>
+
+        <button type="button" onclick="checkDeeds()">Check My Day</button>
+    </form>
+
+    <h2 id="result"></h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
